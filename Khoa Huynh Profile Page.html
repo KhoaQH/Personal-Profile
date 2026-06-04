@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khoa Quang Huynh | Finance Transformation & Digital Data Leader</title>
+  <meta name="description" content="Professional profile website for Khoa Quang Huynh, Finance Transformation and Digital/Data Leader based in Gothenburg, Sweden." />
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --surface: #ffffff;
+      --surface-soft: #eef4fb;
+      --text: #142033;
+      --muted: #5f6f86;
+      --accent: #0b6bcb;
+      --accent-2: #00a6a6;
+      --line: #d9e2ef;
+      --shadow: 0 18px 50px rgba(20, 32, 51, 0.12);
+      --radius-lg: 28px;
+      --radius-md: 18px;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(11, 107, 203, 0.14), transparent 34rem),
+        radial-gradient(circle at top right, rgba(0, 166, 166, 0.12), transparent 28rem),
+        var(--bg);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      background: rgba(247, 249, 252, 0.78);
+      border-bottom: 1px solid rgba(217, 226, 239, 0.8);
+    }
+
+    .nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #fff;
+      box-shadow: 0 12px 30px rgba(11, 107, 203, 0.28);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #0958a8);
+      color: #fff;
+      box-shadow: 0 12px 28px rgba(11, 107, 203, 0.24);
+    }
+
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 18px 34px rgba(11, 107, 203, 0.3); }
+    .btn-secondary { border-color: var(--line); background: rgba(255, 255, 255, 0.72); color: var(--text); }
+    .btn-secondary:hover { border-color: rgba(11, 107, 203, 0.35); color: var(--accent); }
+
+    main { overflow: hidden; }
+
+    .section {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 82px 24px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 42px;
+      align-items: center;
+      min-height: calc(100vh - 74px);
+      padding-top: 70px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 22px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      color: #0a4f96;
+      background: rgba(11, 107, 203, 0.09);
+      font-weight: 800;
+      font-size: 0.85rem;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--accent-2);
+      box-shadow: 0 0 0 6px rgba(0, 166, 166, 0.12);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(3.1rem, 8vw, 6.6rem);
+      line-height: 0.94;
+      letter-spacing: -0.075em;
+    }
+
+    .hero-subtitle {
+      margin: 24px 0 0;
+      font-size: clamp(1.2rem, 2.5vw, 1.75rem);
+      color: var(--muted);
+      max-width: 780px;
+      line-height: 1.35;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 34px;
+    }
+
+    .hero-card {
+      position: relative;
+      min-height: 540px;
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      background: linear-gradient(145deg, rgba(255,255,255,0.95), rgba(238,244,251,0.86));
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255,255,255,0.85);
+    }
+
+    .profile-panel {
+      height: 100%;
+      border-radius: 24px;
+      padding: 28px;
+      color: #fff;
+      background:
+        linear-gradient(160deg, rgba(8, 53, 96, 0.96), rgba(10, 95, 166, 0.9)),
+        radial-gradient(circle at 90% 0%, rgba(0, 166, 166, 0.5), transparent 16rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .profile-panel::after {
+      content: "";
+      position: absolute;
+      inset: auto -90px -90px auto;
+      width: 240px;
+      height: 240px;
+      border-radius: 999px;
+      border: 36px solid rgba(255,255,255,0.09);
+    }
+
+    .initials {
+      width: 96px;
+      height: 96px;
+      display: grid;
+      place-items: center;
+      border-radius: 28px;
+      background: rgba(255,255,255,0.16);
+      border: 1px solid rgba(255,255,255,0.24);
+      font-size: 2.2rem;
+      font-weight: 900;
+      letter-spacing: -0.06em;
+    }
+
+    .profile-panel h2 {
+      margin: 28px 0 8px;
+      font-size: 2rem;
+      line-height: 1.08;
+      letter-spacing: -0.04em;
+    }
+
+    .profile-panel p { color: rgba(255,255,255,0.82); margin: 0; }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 34px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .metric {
+      padding: 18px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+
+    .metric strong { display: block; font-size: 1.85rem; line-height: 1; }
+    .metric span { display: block; margin-top: 8px; color: rgba(255,255,255,0.78); font-size: 0.88rem; }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+      gap: 38px;
+      align-items: end;
+      margin-bottom: 34px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      line-height: 1;
+      letter-spacing: -0.06em;
+    }
+
+    .section-heading p { margin: 0; color: var(--muted); font-size: 1.05rem; }
+
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.86);
+      border: 1px solid rgba(217, 226, 239, 0.82);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: 0 14px 38px rgba(20, 32, 51, 0.07);
+    }
+
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      background: var(--surface-soft);
+      color: var(--accent);
+      font-size: 1.3rem;
+      margin-bottom: 18px;
+    }
+
+    .card h3 { margin: 0 0 10px; font-size: 1.22rem; letter-spacing: -0.03em; }
+    .card p { margin: 0; color: var(--muted); }
+
+    .competency-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .chip {
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.78);
+      border: 1px solid var(--line);
+      color: #314158;
+      font-weight: 650;
+      font-size: 0.94rem;
+    }
+
+    .experience-wrap {
+      position: relative;
+      display: grid;
+      gap: 18px;
+    }
+
+    .experience-item {
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 26px;
+      padding: 26px;
+      border-radius: var(--radius-md);
+      background: rgba(255,255,255,0.88);
+      border: 1px solid rgba(217, 226, 239, 0.88);
+      box-shadow: 0 12px 32px rgba(20, 32, 51, 0.06);
+    }
+
+    .experience-date {
+      color: var(--accent);
+      font-weight: 850;
+    }
+
+    .experience-content h3 {
+      margin: 0 0 4px;
+      font-size: 1.28rem;
+      letter-spacing: -0.03em;
+    }
+
+    .company { color: var(--muted); font-weight: 700; }
+    .experience-content p { color: var(--muted); margin: 14px 0 0; }
+
+    .bullet-list {
+      margin: 16px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+    }
+
+    .bullet-list li { margin: 8px 0; }
+
+    .education-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .education-card {
+      padding: 22px;
+      border-radius: var(--radius-md);
+      background: rgba(255,255,255,0.82);
+      border: 1px solid var(--line);
+    }
+
+    .education-card strong {
+      display: block;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .education-card span { display: block; margin-top: 8px; color: var(--muted); }
+
+    .contact-band {
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      background:
+        linear-gradient(135deg, rgba(8, 53, 96, 0.96), rgba(11, 107, 203, 0.9)),
+        radial-gradient(circle at 100% 10%, rgba(0, 166, 166, 0.45), transparent 20rem);
+      color: #fff;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 28px;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-band h2 { margin: 0; font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1; letter-spacing: -0.06em; }
+    .contact-band p { margin: 14px 0 0; color: rgba(255,255,255,0.82); max-width: 720px; }
+    .contact-actions { display: flex; flex-direction: column; gap: 12px; }
+    .contact-actions .btn-secondary { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.24); color: #fff; }
+
+    footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 26px 24px 42px;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .hero, .section-heading, .contact-band { grid-template-columns: 1fr; }
+      .hero { min-height: auto; }
+      .hero-card { min-height: 460px; }
+      .value-grid, .education-grid { grid-template-columns: 1fr; }
+      .experience-item { grid-template-columns: 1fr; gap: 10px; }
+      .contact-actions { flex-direction: row; flex-wrap: wrap; }
+      footer { flex-direction: column; }
+    }
+
+    @media (max-width: 560px) {
+      .section { padding: 58px 18px; }
+      .nav { padding: 12px 18px; }
+      .brand span { display: none; }
+      .hero-card, .profile-panel, .contact-band { border-radius: 22px; }
+      .metric-grid { grid-template-columns: 1fr; }
+      .hero-actions { flex-direction: column; }
+      .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Khoa Quang Huynh profile home">
+        <span class="brand-mark">KH</span>
+        <span>Khoa Quang Huynh</span>
+      </a>
+      <div class="nav-links">
+        <a href="#profile">Profile</a>
+        <a href="#strengths">Strengths</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="btn btn-primary" href="mailto:khoa.quang.huynh@volvo.com">Contact me</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="section hero">
+      <div class="fade-in">
+        <div class="eyebrow"><span class="dot"></span> Gothenburg-based finance transformation leader</div>
+        <h1>Finance transformation with digital and data leadership.</h1>
+        <p class="hero-subtitle">
+          I help finance organizations strengthen reporting, accounting, process governance, tool development, and data quality by connecting business needs with practical digital execution.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#experience">View experience</a>
+          <a class="btn btn-secondary" href="mailto:khoa.quang.huynh@volvo.com?subject=Professional%20Profile%20Contact">Start a conversation</a>
+        </div>
+      </div>
+
+      <aside class="hero-card fade-in" aria-label="Profile highlights">
+        <div class="profile-panel">
+          <div>
+            <div class="initials">KH</div>
+            <h2>Khoa Quang Huynh</h2>
+            <p>Finance Process & Tool Development | Digital & Data Leadership</p>
+          </div>
+          <div class="metric-grid">
+            <div class="metric"><strong>9+</strong><span>Years across Volvo Group environments</span></div>
+            <div class="metric"><strong>4</strong><span>Volvo Group entities covered</span></div>
+            <div class="metric"><strong>150+</strong><span>Business source systems governed</span></div>
+            <div class="metric"><strong>360°</strong><span>Finance, data, process and IT perspective</span></div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="profile">
+      <div class="section-heading fade-in">
+        <h2>Professional profile</h2>
+        <p>
+          A finance transformation and digital/data leader with deep Volvo Group experience across Group Finance, autonomous solutions, manufacturing operations, and R&D environments.
+        </p>
+      </div>
+      <div class="value-grid">
+        <article class="card fade-in">
+          <div class="card-icon">↗</div>
+          <h3>Finance transformation</h3>
+          <p>Leading initiatives across reporting, accounting, performance management, and process transparency to improve decision support and business control enablement.</p>
+        </article>
+        <article class="card fade-in">
+          <div class="card-icon">◈</div>
+          <h3>Financial data governance</h3>
+          <p>Strengthening accessibility, quality, privacy, security, and accountability of financial data while preparing the foundation for AI and analytics-driven transformation.</p>
+        </article>
+        <article class="card fade-in">
+          <div class="card-icon">☍</div>
+          <h3>Cross-functional execution</h3>
+          <p>Combining project leadership, stakeholder management, process development, and adoption focus to turn strategic needs into practical solutions.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="strengths">
+      <div class="section-heading fade-in">
+        <h2>Core competencies</h2>
+        <p>Capabilities positioned around finance process excellence, digital enablement, analytics, integration, governance, and change adoption.</p>
+      </div>
+      <div class="competency-cloud fade-in" aria-label="Core competencies list">
+        <span class="chip">Finance Transformation</span>
+        <span class="chip">Business Control Enablement</span>
+        <span class="chip">Financial Reporting</span>
+        <span class="chip">Performance Management</span>
+        <span class="chip">Finance Process & Tool Development</span>
+        <span class="chip">SAP Master Finance</span>
+        <span class="chip">SAP S/4HANA Integration</span>
+        <span class="chip">Feeder System Integration</span>
+        <span class="chip">Financial Data Management</span>
+        <span class="chip">Data Governance</span>
+        <span class="chip">Data Quality</span>
+        <span class="chip">Power BI</span>
+        <span class="chip">Analytics & Visualization</span>
+        <span class="chip">Automation & Digitalization</span>
+        <span class="chip">AI & Generative AI for Finance</span>
+        <span class="chip">Project Management</span>
+        <span class="chip">Stakeholder Management</span>
+        <span class="chip">Business Process Management</span>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-heading fade-in">
+        <h2>Professional experience</h2>
+        <p>End-to-end experience from finance transformation and SAP-based financial data flows to process governance, compliance, and business management systems.</p>
+      </div>
+
+      <div class="experience-wrap">
+        <article class="experience-item fade-in">
+          <div>
+            <div class="experience-date">May 2022 – Present</div>
+          </div>
+          <div class="experience-content">
+            <h3>Digital Solution Manager – Financial Control & Accounting</h3>
+            <div class="company">Volvo Group Finance</div>
+            <p>Leading finance transformation initiatives across reporting, accounting, and performance management, with focus on finance data governance, analytics enablement, and end-to-end information flows.</p>
+            <ul class="bullet-list">
+              <li>Chief Project Manager for the Feeder System Integration Program, governing financial data quality between 150+ business source systems and SAP Master Finance 1.0.</li>
+              <li>Developing a comprehensive Data Management and Governance framework to improve accessibility, quality, privacy, security, and accountability.</li>
+              <li>Contributing to SAP S/4HANA implementation through master data model integration into business feeder systems.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item fade-in">
+          <div>
+            <div class="experience-date">Mar 2021 – May 2022</div>
+          </div>
+          <div class="experience-content">
+            <h3>Process Manager</h3>
+            <div class="company">Volvo Autonomous Solutions</div>
+            <p>Built and managed the Business Management System for a newly formed Volvo business unit, embedding process discipline, controls, and compliance from day one.</p>
+            <ul class="bullet-list">
+              <li>Established end-to-end business management processes aligned with ISO requirements and Volvo Group standards.</li>
+              <li>Designed process control and compliance frameworks for autonomous transport solution development.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item fade-in">
+          <div>
+            <div class="experience-date">Dec 2019 – Mar 2021</div>
+          </div>
+          <div class="experience-content">
+            <h3>Process Developer & BPM Implementation Manager</h3>
+            <div class="company">Volvo Group Trucks Operations</div>
+            <p>Developed process management frameworks, methods, and tools from an end-to-end perspective across GTO operations.</p>
+            <ul class="bullet-list">
+              <li>Improved documentation workflows to increase accessibility, consistency, and audit-readiness.</li>
+              <li>Chief Project Manager for the GTO Document Management System pre-study.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item fade-in">
+          <div>
+            <div class="experience-date">May 2017 – Dec 2019</div>
+          </div>
+          <div class="experience-content">
+            <h3>Business Consultant</h3>
+            <div class="company">Volvo Group Trucks Technology</div>
+            <p>Drove process development for hardware and software engineering in Volvo Group Trucks R&D, including compliance-critical data processes.</p>
+            <ul class="bullet-list">
+              <li>Managed the Vehicle Data Access process in alignment with GDPR and legal requirements.</li>
+              <li>Supported the GTT R&D Analytics sub-portfolio strategic roadmap.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading fade-in">
+        <h2>Education</h2>
+        <p>A blend of international management education and strong engineering foundation across telecommunications, signal processing, and technology.</p>
+      </div>
+      <div class="education-grid">
+        <div class="education-card fade-in"><strong>MBA, International Project Management</strong><span>ESCP Business School, France · 2014</span></div>
+        <div class="education-card fade-in"><strong>Licentiate of Engineering, Telecommunications</strong><span>Chalmers University of Technology, Sweden · 2011</span></div>
+        <div class="education-card fade-in"><strong>MSc, Signal Processing and Telecommunications</strong><span>Grenoble Institute of Technology, France · 2008</span></div>
+        <div class="education-card fade-in"><strong>BEng, Electronics and Telecommunications</strong><span>HCMUT · Valedictorian · 2007</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="contact-band fade-in">
+        <div>
+          <h2>Let’s connect.</h2>
+          <p>I am based in Gothenburg, Sweden, and open to conversations around finance transformation, business control enablement, data governance, analytics, SAP integration, and digital finance leadership.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:khoa.quang.huynh@volvo.com">khoa.quang.huynh@volvo.com</a>
+          <a class="btn btn-secondary" href="tel:+46765537448">+46 76 553 7448</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> Khoa Quang Huynh. Professional profile website.</span>
+    <span>Finance Process · Digital · Data · Transformation</span>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.14 });
+
+    document.querySelectorAll('.fade-in').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
